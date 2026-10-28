@@ -5,6 +5,7 @@
 <!-- 请在表首添加新行 -->
 | 名称  |  作者  | 备注  |
 |-------| ----- |------ |
+| [九霄问道（WenDao-Plugin）](https://gitee.com/Tloml-Starry/WenDao-Plugin) | [@Tloml-Starry](https://gitee.com/Tloml-Starry) | 基于九黎 / TRSS-Yunzai 的长期修仙养成插件：111 境 × 9 层、九道择一、宗门、奇遇、法宝、灵兽、灵阵等完整闭环；存档按 QQ 号全群互通，全指令图片回复（四套时段主题）；每条指令另有 #问道 前缀写法，可整体避开与其他插件的指令冲突 |
 | [帝国玫瑰（rose-plugin）](https://github.com/nahida2203/hajimi-game) | [@nahida2203](https://github.com/nahida2203) | 哈基米攻略游戏，额，就是。。。。。。。。。。。你们自己看吧 |
 | [宠物养成（cwer-plugin）](https://github.com/shiomon/cwer-plugin) | [@shiomon](https://github.com/shiomon) | 宠物养成插件，基于Yunzai框架的1对1宠物养成小游戏 |
 | [猫娘调教（smer-plugin）](https://github.com/shiomon/smer-plugin) | [@shiomon](https://github.com/shiomon) | 猫娘调教插件，基于Yunzai框架的猫娘养成调教小游戏 |
