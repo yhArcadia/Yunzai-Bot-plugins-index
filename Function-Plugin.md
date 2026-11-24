@@ -35,7 +35,6 @@
 | [Lotus-Plugin](https://github.com/MOPELotus/Lotus-ReFactor/) | [@MOPELotus](https://github.com/MOPELotus/) | 【已重构，请使用新库】提供完整的多通行证绑定、米游社社区/游戏自动签到、过码链路、最新最全的 Nanoka 图鉴/深渊详情查询等功能。 |
 | [今日小猪(rollpig-plugin)](https://github.com/ZuBeri05/rollpig-plugin) | [@ZuBeri05](https://github.com/ZuBeri05) | 可以每日抽取专属小猪性格、从 PigHub 随机获取猪猪图片、以及搜索特定猪猪的功能。 |
 | [宝塔插件(BTPanel-Plugin)](../../../../../yll14/btpanel-plugin) | [@yll14](../../../../../yll14) | 宝塔面板运维插件，支持系统状态、网站、数据库、计划任务等管理。 |
-| [MATOOL-Plugin](https://github.com/Muoan/MATOOL-Plugin) | [@墨安](https://github.com/Muoan) | 墨安游戏助手适配插件·原神星铁绝区零功能，抽卡记录遵循UIGFV4.2标准|
 | [guess-plugin](https://github.com/Small-JiaJia/guess-plugin) | [@小佳佳](https://github.com/Small-JiaJia) | 猜角色类插件，支持头像、全身立绘、命座、天赋等多种不同类型的猜图模式，玩法丰富多样。|
 | [桌游查询插件(yunzai-bgg-plugin)](https://github.com/fsqhn/yunzai-bgg-plugin) | [@fsqhn](https://github.com/fsqhn) | 桌游信息查询插件，支持通过中文名智能搜索桌游，获取 BGG / 集石 的详细数据，并支持 AI 智能翻译与多搜索引擎聚合。|
 | [Hapi-connector-plugin](https://github.com/AIGC-Yunzai/hapi_connector-plugin) | [@misaka20002](https://github.com/misaka20002) [@127Wzc](https://github.com/127Wzc) | 连接 HAPI 后端，通过聊天窗口远程查看、切换、创建和管理 Claude Code / Codex 等的 AI 会话。 |
