@@ -5,6 +5,7 @@
 <!-- 请在表首添加新行 -->
 | 名称  |  作者  | 备注  |
 |-------| ----- |------ |
+| [AI-State-Plugin (AI 状态与重置监控)](https://github.com/LiuYunLingNai/AI-State-Plugin) | [@LiuYunLingNai](https://github.com/LiuYunLingNai) | 面向 TRSS-Yunzai / Miao-Yunzai 的 AI 额度重置与官方服务状态聚合监控插件，支持 Codex Reset（公开重置、24/48h 概率预测与本地 /status 个人额度倒计时）、Gemini Reset（Google Antigravity 公开重置与预告）及 DeepSeek 官方核心组件状态与事故恢复追踪，提供 #ai状态 一图总览、三平台独立群订阅定时播报与逐目标重试、Clarity / Obsidian 双主题图片卡片渲染及锅巴面板配置，零额外第三方依赖。 |
 | [Yunzai-LLM-Plugin](https://github.com/KCFindstr/Yunzai-LLM-Plugin) | [@KCFindstr](https://github.com/KCFindstr) | 适用于云崽的大模型对话插件，支持主流协议接入与提示词缓存，内置 Web 可视化管理面板、细粒度额度控制、分层记忆、机器人电脑、定时任务等特性。支持通过决策模型智能选择思考强度和主动回复。 |
 | [JiuLi-Plugin](https://github.com/RainFoam0693/JiuLi-Plugin) | [@RainFoam0693](https://github.com/RainFoam0693) | 基于原 TRSS 插件继续维护的多功能工具插件，提供二维码生成与识别、QQ 账号档案（ICQQ）、Markdown 渲染、代码高亮、系统信息、远程命令与文件管理，内置图片插件市场和安装器，支持 QQ 官机原生按钮，图片日志为 JiuLi 适配。 |
 | [鱼鱼找鸡 (yunzai-plugin-fish-chicken)](https://github.com/1055169799/fish-chicken) | [@Jinx](https://github.com/1055169799) | 引用一张图，发「#这是什么鸡 / #这是哪只鸡」反查 coser 的社媒账号；多引擎（谷歌 Lens、SauceNAO、trace.moe、Yandex、百度识图），全局搜图间隔防 SauceNAO 429、图片缓存、每日配额，支持锅巴面板配置。 |
