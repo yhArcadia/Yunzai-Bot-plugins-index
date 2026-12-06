@@ -5,6 +5,7 @@
 <!-- 请在表首添加新行 -->
 | 名称  |  作者  | 备注  |
 |-------| ----- |------ |
+| [指令帮助 (command-help-plugin)](https://gitee.com/longhengmu/command-help-plugin) | [@龙横木](https://gitee.com/longhengmu) | 适配云崽与 JiuLi，读取已加载插件的指令，支持中文插件查询、关键词与插件内搜索、优先级和用途说明、只读匹配测试及冲突诊断。[GitHub 镜像](https://github.com/cchanlan/command-help-plugin) |
 | [qq-official-bot-plugin](https://gitee.com/XingYunStar/qq-official-bot-plugin) | [@星陨](https://gitee.com/XingYunStar) | [QQBot-Plugin](https://gitee.com/TimeRainStarSky/Yunzai-QQBot-Plugin)使用的SDK[`qq-group-bot`](https://www.npmjs.com/package/qq-group-bot)已停止更新。本插件使用持续更新的SDK[`qq-official-bot`](https://www.npmjs.com/package/qq-official-bot)，可直接使用AppID和AppSecret连接，而旧版额外需token，现已获取不到，相对于旧版新增的功能有：禁言、踢人、撤回、群信息、成员信息、群通知、入群审批、URL处理、引用消息、自动重连、WebUI，[新增功能](https://gitee.com/XingYunStar/qq-official-bot-plugin/tree/main#%E6%96%B0%E7%89%88%E6%94%AF%E6%8C%81%E4%BA%86%E4%BB%80%E4%B9%88) [GitHub 镜像](https://github.com/XingYunStar/qq-official-bot-plugin) |
 | [AI-State-Plugin (AI 状态与重置监控)](https://github.com/LiuYunLingNai/AI-State-Plugin) | [@LiuYunLingNai](https://github.com/LiuYunLingNai) | 面向 TRSS-Yunzai / Miao-Yunzai 的 AI 额度重置与官方服务状态聚合监控插件，支持 Codex Reset（公开重置、24/48h 概率预测与本地 /status 个人额度倒计时）、Gemini Reset（Google Antigravity 公开重置与预告）及 DeepSeek 官方核心组件状态与事故恢复追踪，提供 #ai状态 一图总览、三平台独立群订阅定时播报与逐目标重试、Clarity / Obsidian 双主题图片卡片渲染及锅巴面板配置，零额外第三方依赖。 |
 | [Yunzai-LLM-Plugin](https://github.com/KCFindstr/Yunzai-LLM-Plugin) | [@KCFindstr](https://github.com/KCFindstr) | 适用于云崽的大模型对话插件，支持主流协议接入与提示词缓存，内置 Web 可视化管理面板、细粒度额度控制、分层记忆、机器人电脑、定时任务等特性。支持通过决策模型智能选择思考强度和主动回复。 |
