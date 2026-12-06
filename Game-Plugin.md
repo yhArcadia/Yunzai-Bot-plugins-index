@@ -5,6 +5,7 @@
 <!-- 请在表首添加新行 -->
 | 名称  |  作者  | 备注  |
 |-------| ----- |------ |
+| [洛克王国世界查询插件 (salipet-plugin)](https://gitee.com/gzsw123/salipet-plugin) | [@LUCK小运](https://gitee.com/gzsw123) | 洛克王国世界（ROCOM）查询插件：远行商人货架与换货自动推送（按群号白名单）、按尺寸重量查蛋、赛季异色名单与大量出没排期、周版本更新公告整图 |
 | [和平精英插件 (PUBG-Helper-Plugin)](https://github.com/TciFurh/PUBG-Helper-Plugin) | [@傅卿何](https://github.com/TciFurh) | 和平精英营地查询插件：战绩、主页、资产、周报、枪械熟练度，单局详情自适应经典/地铁/超体/团竞四种模式；QQ/微信扫码登录，多账号管理；每日任务自动完成并领奖。 |
 | [无畏契约插件 (Valorant-Plugin)](https://github.com/Looking08/Valorant-Plugin) | [@Looking08](https://github.com/Looking08) | 无畏契约手游国服掌瓦战绩查询：生涯面板、最近对局、单局详情、枪械熟练度、同场玩家查询；微信 / QQ 扫码登录免抓包，登录态按 QQ 号一人一份，到期重扫即可。 |
 | [星穹铁道文本图鉴插件 (srBookdex-plugin)](https://github.com/devil233-ui/srBookdex-plugin) | [@devil](https://github.com/devil233-ui) | 崩坏：星穹铁道米游社 wiki 的文本检索与阅读插件，覆盖阅读物、任务、角色、光锥、遗器、道具材料等 15 个分类、约 3600 条条目，支持按分类更新与强制核对、分类内搜索与全局搜索，本地没有命中的词条会去 bwiki 兜底检索，首次使用请先执行 *统一更新 全量拉取数据。与原神侧的 bookdex-plugin 同一套命令风格。 |
