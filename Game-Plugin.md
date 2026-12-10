@@ -5,6 +5,7 @@
 <!-- 请在表首添加新行 -->
 | 名称  |  作者  | 备注  |
 |-------| ----- |------ |
+| [星布谷地星球名片插件 (planet-card)](https://github.com/haotianshouwang/planet-card) | [@昊天兽王](https://github.com/haotianshouwang) | 星布谷地（Petit Planet）米游社星球名片查询插件：按官方星球名片样式出图，含入住天数、露卡树、房屋评分、入住友邻与六类图鉴进度，所有指令出图不回裸文字；登录态复用云崽（原神插件扫码登录或公共 CK），插件本身不保存也不展示登录态来源 |
 | [洛克王国世界查询插件 (salipet-plugin)](https://gitee.com/gzsw123/salipet-plugin) | [@LUCK小运](https://gitee.com/gzsw123) | 洛克王国世界（ROCOM）查询插件：远行商人货架与换货自动推送（按群号白名单）、按尺寸重量查蛋、赛季异色名单与大量出没排期、周版本更新公告整图 |
 | [和平精英插件 (PUBG-Helper-Plugin)](https://github.com/TciFurh/PUBG-Helper-Plugin) | [@傅卿何](https://github.com/TciFurh) | 和平精英营地查询插件：战绩、主页、资产、周报、枪械熟练度，单局详情自适应经典/地铁/超体/团竞四种模式；QQ/微信扫码登录，多账号管理；每日任务自动完成并领奖。 |
 | [无畏契约插件 (Valorant-Plugin)](https://github.com/Looking08/Valorant-Plugin) | [@Looking08](https://github.com/Looking08) | 无畏契约手游国服掌瓦战绩查询：生涯面板、最近对局、单局详情、枪械熟练度、同场玩家查询；微信 / QQ 扫码登录免抓包，登录态按 QQ 号一人一份，到期重扫即可。 |
