@@ -5,6 +5,7 @@
 <!-- 请在表首添加新行 -->
 | 名称 | 作者 | 备注 |
 | -- | -- | -- |
+| [ALemonJS 安装图文教程](https://ll-cn.github.io/alemonjs-install-guide/) | [@ll-cn](https://github.com/ll-cn) |  ALemonJS 框架安装教程：手机 ALemonAPP 与电脑版 ALemonX 两套装法，含 QQ Bot 接入、插件安装、常见报错排查 |
 | [Yunzai部署教程](https://www.bilibili.com/opus/680591757761576977) | [@会飞的芒果猫](https://space.bilibili.com/609035442) | 云崽机器人(Yunzai-Bot)的部署帮助 |
 | [Yunzai插件开发skill](https://gitee.com/yeqiu6080/yunzai-plugin-skill/) |  @yeqiu6080 | 让AI工具更熟练地写trss崽插件（可能） |
 | [Yunzai文档【论坛】](https://yzai.top/)| [@墨安](https://github.com/Muoan) | 包含TRSS/MIAO/NEXT的文档【论坛】更新有用的教程也欢迎嘿壳入驻 |
