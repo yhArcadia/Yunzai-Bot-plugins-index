@@ -5,7 +5,7 @@
 <!-- 请在表首添加新行 -->
 | 名称  |  作者  | 备注  |
 |-------| ----- |------ |
-| [QQ 掉线提醒 (Huitian-offline-alert)](https://github.com/OriginSXC/Huitian-offline-alert) | [@OriginSXC](https://github.com/OriginSXC) | 适用于 TRSS-Yunzai 和 Miao-Yunzai。QQ 号登录失效时提醒主人，支持重复提醒、恢复通知和锅巴面板配置。TRSS-Yunzai 监控 OneBot v11 正向 WebSocket（NapCat、Snowluma、LLOneBot 等），由另一个账号私聊；Miao-Yunzai 监控 icqq，通过 Server酱、IYUU、飞书推送。[Gitee 镜像](https://gitee.com/OriginSXC/Huitian-offline-alert) |
+| [掉线提醒 (Huitian-offline-alert)](https://github.com/OriginSXC/Huitian-offline-alert) | [@OriginSXC](https://github.com/OriginSXC) | 适用于 TRSS-Yunzai 和 Miao-Yunzai。云崽上的账号掉线时提醒主人，支持重复提醒、恢复通知和锅巴面板配置。TRSS-Yunzai 自动监控连过云崽的账号（OneBot v11、QQ 官方机器人、KOOK 等），由另一个在线账号私聊；Miao-Yunzai 监控 icqq，通过 Server酱、IYUU、飞书推送。[Gitee 镜像](https://gitee.com/OriginSXC/Huitian-offline-alert) |
 | [HeiMiao](https://gitee.com/Kokomitianqing/HeiMiao) |  [@Kokomitianqing](https://gitee.com/Kokomitianqing) | 给Miao-plugin做的黑夜主题，旧界面看腻了，换个新界面，0手搓纯AI制作。 |
 | [QQBot适配器（QQBot-Plugin）](https://gitee.com/wind-trace-typ/Yunzai-QQBot-Plugin) |  [@风之迹](https://gitee.com/wind-trace-typ) | 基于[TRSS版QQBot-Plugin](https://gitee.com/TimeRainStarSky/Yunzai-QQBot-Plugin)做出的改版，跟随平台更新同步跟进，新增包含扫码登录、全量、批量禁言、批量踢人、入群审批、素材、菜单管理等功能，搭配[聚合图床插件(ImageBed-Plugin)](https://gitee.com/wind-trace-typ/ImageBed-Plugin)使md图片无需经本地http服务器发送非常方便 |
 | [指令帮助 (command-help-plugin)](https://gitee.com/longhengmu/command-help-plugin) | [@龙横木](https://gitee.com/longhengmu) | 适配云崽与 JiuLi，读取已加载插件的指令，支持中文插件查询、关键词与插件内搜索、优先级和用途说明、只读匹配测试及冲突诊断。[GitHub 镜像](https://github.com/cchanlan/command-help-plugin) |
