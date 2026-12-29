@@ -6,7 +6,7 @@
 <!-- 请在表首添加新行。在“源码”列，链接指向的是该js文件的源码（raw）地址 -->
 | 名称  |  作者  | 源码 | 备注  |
 | --- | --- | ---- | ------- |
-| [大视频自动压缩](https://github.com/OriginSXC/Huitian-video-compress) | [@OriginSXC](https://github.com/OriginSXC) | [查看源码](https://raw.githubusercontent.com/OriginSXC/Huitian-video-compress/main/huitian-video-compress.js) | 适用于 TRSS-Yunzai，视频因太大或群文件已满（官方机器人报 40093003）发不出去时，自动压到 30MB 以内重发，发得出去的不压，需要 ffmpeg |
+| [大视频自动压缩](https://github.com/OriginSXC/Huitian-js-plugins/blob/main/docs/huitian-video-compress.md) | [@OriginSXC](https://github.com/OriginSXC) | [查看源码](https://raw.githubusercontent.com/OriginSXC/Huitian-js-plugins/main/huitian-video-compress.js) | 适用于 TRSS-Yunzai，视频因太大或群文件已满（官方机器人报 40093003）发不出去时，自动压到 30MB 以内重发，发得出去的不压，需要 ffmpeg |
 | [Pixiv/B站 Cookie 登录](https://github.com/1055169799/Yunzai-plugins-example) | [@1055169799](https://github.com/1055169799) | [查看源码](https://raw.githubusercontent.com/1055169799/Yunzai-plugins-example/main/cookie-login.js) | 浏览器辅助登录 Pixiv；B站扫码登录，自动写入 sakura-plugin 的 cookie。B站所有人可用，Pixiv仅主人。 |
 |[FX战士回合制版](https://gitee.com/Daroach/Yunzai-js/tree/master/) | [ @花澤立花理香菜 ](https://gitee.com/Daroach/) | [查看源码](https://gitee.com/Daroach/Yunzai-js/blob/master/FX%E6%88%98%E5%A3%AB.js) | 来跟韭留美一起进行虚拟的FX小游戏吧。可私聊or群聊玩 |
 | [绝区零历史卡池查询](https://github.com/devil233-ui/gachaHistory-for-ZZZ)|  [@devil233](https://github.com/devil233-ui) | [查看源码](https://github.com/devil233-ui/gachaHistory-for-ZZZ/raw/refs/heads/master/ZZZ%E5%8D%A1%E6%B1%A0%E6%9F%A5%E8%AF%A2.js)  | 纯文本输出，支持zzz-plugin和atlas的别名 |
