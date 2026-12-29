@@ -6,6 +6,7 @@
 <!-- 请在表首添加新行。在“源码”列，链接指向的是该js文件的源码（raw）地址 -->
 | 名称  |  作者  | 源码 | 备注  |
 | --- | --- | ---- | ------- |
+| [明日方舟干员攻略图](https://github.com/OriginSXC/Huitian-js/blob/main/docs/huitian-arknights.md) | [@OriginSXC](https://github.com/OriginSXC) | [查看源码](https://raw.githubusercontent.com/OriginSXC/Huitian-js/main/huitian-arknights.js) | 发 #方舟莫菲丝攻略，回复森空岛作者画的培养攻略图，保留署名和原帖，新干员也能查，不用登录。适用于 TRSS-Yunzai，需要 sharp 或 ffmpeg |
 | [终末地攻略与公告图](https://github.com/OriginSXC/Huitian-js/blob/main/docs/huitian-endfield.md) | [@OriginSXC](https://github.com/OriginSXC) | [查看源码](https://raw.githubusercontent.com/OriginSXC/Huitian-js/main/huitian-endfield.js) | 查《明日方舟：终末地》干员攻略，把官方公告排成图片，有新公告自动发到群里，不用登录。适用于 TRSS-Yunzai，需要 sharp 或 ffmpeg |
 | [大视频自动压缩](https://github.com/OriginSXC/Huitian-js/blob/main/docs/huitian-video-compress.md) | [@OriginSXC](https://github.com/OriginSXC) | [查看源码](https://raw.githubusercontent.com/OriginSXC/Huitian-js/main/huitian-video-compress.js) | 适用于 TRSS-Yunzai，视频因太大或群文件已满（官方机器人报 40093003）发不出去时，自动压到 30MB 以内重发，发得出去的不压，需要 ffmpeg |
 | [Pixiv/B站 Cookie 登录](https://github.com/1055169799/Yunzai-plugins-example) | [@1055169799](https://github.com/1055169799) | [查看源码](https://raw.githubusercontent.com/1055169799/Yunzai-plugins-example/main/cookie-login.js) | 浏览器辅助登录 Pixiv；B站扫码登录，自动写入 sakura-plugin 的 cookie。B站所有人可用，Pixiv仅主人。 |
